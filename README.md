@@ -22,7 +22,7 @@
 <br>
 
 <p align="center">
-<a href="mailto:itsrealkarthik@gmail.com"><img src="https://img.icons8.com/ios-glyphs/30/888888/new-post.png" alt="Email" title="Email" height="26" hspace="12"/></a><a href="https://linkedin.com/in/itsrealkarthik"><img src="https://img.icons8.com/ios-glyphs/30/888888/linkedin.png" alt="LinkedIn" title="LinkedIn" height="26" hspace="12"/></a><a href="https://github.com/itsrealkarthik"><img src="https://img.icons8.com/ios-glyphs/30/888888/globe.png" alt="Website" title="Website (coming soon)" height="26" hspace="12"/></a>
+<a href="mailto:itsrealkarthik@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.icons8.com/ios-glyphs/30/cccccc/new-post.png"><img src="https://img.icons8.com/ios-glyphs/30/444444/new-post.png" alt="Email" title="Email" height="26" hspace="12"/></picture></a><a href="https://linkedin.com/in/itsrealkarthik"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.icons8.com/ios-glyphs/30/cccccc/linkedin.png"><img src="https://img.icons8.com/ios-glyphs/30/444444/linkedin.png" alt="LinkedIn" title="LinkedIn" height="26" hspace="12"/></picture></a><a href="https://github.com/itsrealkarthik"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.icons8.com/ios-glyphs/30/cccccc/globe.png"><img src="https://img.icons8.com/ios-glyphs/30/444444/globe.png" alt="Website" title="Website (coming soon)" height="26" hspace="12"/></picture></a>
 </p>
 
 <picture>
