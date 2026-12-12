@@ -20,15 +20,13 @@
 </p>
 
 <br>
-<br>
 
 <p align="center">
-  <a href="mailto:itsrealkarthik@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/itsrealkarthik">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="">Website (coming soon)</a> 
+<a href="mailto:itsrealkarthik@gmail.com"><img src="https://img.icons8.com/ios-glyphs/30/888888/new-post.png" alt="Email" title="Email" height="26" hspace="12"/></a><a href="https://linkedin.com/in/itsrealkarthik"><img src="https://img.icons8.com/ios-glyphs/30/888888/linkedin.png" alt="LinkedIn" title="LinkedIn" height="26" hspace="12"/></a><a href="https://github.com/itsrealkarthik"><img src="https://img.icons8.com/ios-glyphs/30/888888/globe.png" alt="Website" title="Website (coming soon)" height="26" hspace="12"/></a>
 </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <img alt="" src="./assets/footer-light.svg" width="100%" />
 </picture>
+
