@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="26" height="26" role="img" aria-label="Website">
+  <g fill="none" stroke="#444444" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"/>
+    <ellipse cx="12" cy="12" rx="4.2" ry="9"/>
+    <line x1="3.52" y1="9" x2="20.48" y2="9"/>
+    <line x1="3.52" y1="15" x2="20.48" y2="15"/>
+  </g>
+</svg>
